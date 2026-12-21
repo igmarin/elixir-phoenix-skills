@@ -3,14 +3,8 @@ name: broadway-data-pipelines
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY when building data processing pipelines or consuming message queues. Invoke before
-  implementing GenStage or Broadway consumers. Covers Broadway setup, producers, processors,
-  batchers, and error handling.
-  Trigger words: Broadway, GenStage, data pipeline, message queue, consumer, producer, batcher,
-
-  SQS, Kafka, RabbitMQ, broadway_sqs, broadway_kafka, handle_message, handle_batch, handle_failed,
-  Broadway.start_link, Broadway.Message, push_message, dead letter queue, DLQ.
+description: >-
+  Use when building Broadway or GenStage pipelines that consume SQS, Kafka, or RabbitMQ, including processors, batchers, handle_message, handle_batch, handle_failed, and dead letter queues.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

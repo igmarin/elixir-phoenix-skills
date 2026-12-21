@@ -18,7 +18,6 @@
 - [ ] Write characterization test that documents current behavior
 - [ ] `mix test test/path/to/char_test.exs` PASSES (behavior is captured)
 - [ ] Identify inputs and outputs of the code being refactored
-- [ ] Propose specific refactoring and get user approval
 
 ### During Refactoring
 - [ ] Make ONE atomic transformation at a time

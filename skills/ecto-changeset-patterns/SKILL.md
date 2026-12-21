@@ -3,11 +3,8 @@ name: ecto-changeset-patterns
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for ALL changeset work beyond basic CRUD. Invoke before writing multiple changesets,
-  cast_assoc, or conditional validation. Covers separate changesets per operation, cast_assoc pitfalls,
-  composition, conditional validation with opts, field transformations, and uniqueness validation.
-  Trigger words: changeset, cast_assoc, validation, separate changesets, conditional validation, update_change.
+description: >-
+  Use when writing changesets beyond basic CRUD, such as separate changesets per operation, cast_assoc, conditional validation with opts, update_change transformations, or uniqueness validation.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -265,7 +262,6 @@ end
 - `ecto-essentials` — schema, query, and migration foundations
 - `ecto-nested-associations` — `cast_assoc` for deeply nested data structures
 - `testing-essentials` — changeset tests with `errors_on/1` helpers
-- `apply-ecto-conventions` — enforce changeset conventions on existing code
 
 ---
 

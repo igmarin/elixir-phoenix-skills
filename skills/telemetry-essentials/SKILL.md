@@ -3,11 +3,8 @@ name: telemetry-essentials
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for ALL telemetry, logging, and observability work. Invoke before writing telemetry
-  handlers, Logger calls, or metrics code. Covers structured logging, :telemetry basics, Ecto events,
-  Phoenix events, LiveDashboard, custom business metrics, and external tool integration.
-  Trigger words: telemetry, logging, Logger, metrics, LiveDashboard, observability, structured logging.
+description: >-
+  Use when adding Logger calls, structured logging, :telemetry handlers, metrics, LiveDashboard, or Ecto and Phoenix event observability in an Elixir app.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

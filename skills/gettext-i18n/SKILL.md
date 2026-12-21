@@ -3,11 +3,8 @@ name: gettext-i18n
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Use when implementing internationalization (i18n) in Elixir/Phoenix applications. Invoke before
-  adding translations or supporting multiple languages. Covers Gettext setup, translation functions,
-  pluralization, locale management, and .po/.pot file workflows.
-  Trigger words: gettext, i18n, internationalization, translation, locale, pluralization, multiple languages.
+description: >-
+  Use when adding translations or i18n to an Elixir or Phoenix app, including Gettext setup, pluralization, locale management, and .po/.pot workflows.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

@@ -3,11 +3,8 @@ name: deployment-gotchas
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for deployment and release configuration. Invoke before modifying config/, rel/, or Dockerfile.
-  Covers runtime.exs vs config.exs, release migrations, PHX_HOST/PHX_SERVER, asset deployment,
-  secret management, health endpoints, and production log levels.
-  Trigger words: deployment, release, runtime.exs, config, migration, PHX_HOST, Docker, health check, secrets.
+description: >-
+  Use when changing config/, runtime.exs, rel/, or a Dockerfile, or setting up releases, release migrations, PHX_HOST/PHX_SERVER, secrets, assets, health checks, or production log levels.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

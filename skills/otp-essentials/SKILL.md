@@ -3,12 +3,8 @@ name: otp-essentials
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for ALL OTP work. Invoke before writing GenServer, Supervisor, Task, or Agent
-  modules. Processes are for concurrency, state, and isolation — not code organization.
-  Keep callbacks thin; pure modules do the work (FCIS). Covers GenServer API, handle_continue,
-  call vs cast, supervision, Task, Agent, Registry, ETS. Trigger words: GenServer, Supervisor,
-  OTP, Task, Agent, Registry, ETS, process, supervision, thin callbacks.
+description: >-
+  Use when writing GenServer, Supervisor, Task, Agent, Registry, or ETS code, using processes only for concurrency, state, or isolation and keeping callbacks thin over pure modules.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

@@ -3,15 +3,8 @@ name: benchee-profiling
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY when profiling and benchmarking Elixir code, or before optimizing performance-critical
-  code. Sets up Benchee benchmarks, measures execution time, compares function implementations,
-  generates profiling reports with :fprof and :eprof, and integrates benchmark regression checks
-  into CI pipelines.
-  Trigger words: Benchee, benchmark, profiling, performance, optimization, speed, comparison,
-
-  benchee.run, benchee.measure, fprof, eprof, profile, ips, runtime, memory_time, warmup,
-  batch_size, inputs, regression, baseline, performance comparison.
+description: >-
+  Use when benchmarking or profiling Elixir code with Benchee, :fprof, or :eprof, comparing implementations, or adding performance regression checks before optimizing a hot path.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

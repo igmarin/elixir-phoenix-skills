@@ -4,7 +4,7 @@ Use the smallest card that matches the task:
 
 - `code-quality` for targeted Credo, formatter, and static-analysis work.
 - `refactor-code` for behavior-preserving structure changes.
-- `code-review` for a diff review.
+- `elixir-review` for a diff review.
 - `respond-to-review` for evaluating and addressing reviewer feedback.
 - `testing-essentials` for ExUnit patterns.
 

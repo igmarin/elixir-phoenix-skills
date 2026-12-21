@@ -3,14 +3,8 @@ name: phoenix-json-api
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Handles Phoenix-specific JSON API construction end-to-end. Use when building or modifying Phoenix
-  API controllers, router pipelines, FallbackController error handling, paginated list endpoints,
-  URL-versioned API routes (/api/v1/), or Bearer token authentication plugs in an Elixir/Phoenix
-  application. Covers the full workflow from route definition to structured JSON error responses.
-  Trigger words: Phoenix JSON API, API pipeline, FallbackController, paginated API, Bearer token plug,
-
-  API versioning, Elixir API controller, action_fallback.
+description: >-
+  Use when building or changing Phoenix JSON API controllers, API router pipelines, FallbackController errors, paginated endpoints, /api/v1 versioning, or Bearer token plugs.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

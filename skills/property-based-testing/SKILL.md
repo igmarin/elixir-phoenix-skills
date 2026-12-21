@@ -3,11 +3,8 @@ name: property-based-testing
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Use when writing tests that need to cover many input combinations or complex edge cases. Generates
-  custom StreamData generators, writes ExUnitProperties tests, configures shrinking strategies, and
-  creates property-based test patterns for data transformations, algorithms, and state machines.
-  Trigger words: property-based testing, StreamData, ExUnitProperties, generators, fuzzing, shrinking.
+description: >-
+  Use when tests must cover many input combinations or edge cases with StreamData and ExUnitProperties, including custom generators, shrinking, and properties for transformations or state machines.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

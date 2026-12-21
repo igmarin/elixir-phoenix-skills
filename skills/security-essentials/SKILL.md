@@ -3,12 +3,8 @@ name: security-essentials
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Provides security guidelines and patterns for Elixir/Phoenix applications. Use when writing
-  auth, token handling, redirects, or user input processing, or when any security concern
-  arises. Covers atom exhaustion, SQL injection, open redirects, XSS, sensitive data in logs,
-  timing attacks, CSRF, and dependency auditing.
-  Trigger words: security, atom exhaustion, SQL injection, XSS, open redirect, timing attack, CSRF, Sobelow.
+description: >-
+  Use when writing auth, token handling, redirects, or user input processing in Elixir or Phoenix, or checking atom exhaustion, SQL injection, XSS, open redirects, timing attacks, CSRF, log leaks, or Sobelow.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -321,7 +317,7 @@ end
 
 | Predecessor | This Skill | Successor |
 |-------------|------------|-----------|
-| phoenix-auth-customization | security-essentials | phoenix-authorization-patterns |
+| phoenix-authentication | security-essentials | phoenix-authorization-patterns |
 | ecto-essentials | security-essentials | telemetry-essentials |
 
-**Companion skills:** `phoenix-authorization-patterns`, `phoenix-auth-customization`, `phoenix-liveview-auth`, `code-quality`.
+**Companion skills:** `phoenix-authorization-patterns`, `phoenix-authentication`, `code-quality`.

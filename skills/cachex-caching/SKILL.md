@@ -3,13 +3,8 @@ name: cachex-caching
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for implementing caching in Elixir applications. Invoke before adding caching layers.
-  Configures Cachex instances, implements cache-aside and get-or-set patterns, sets TTL policies,
-  builds cache warmers, monitors cache statistics, and sets up distributed caching across nodes.
-  Trigger words: Cachex, caching, cache, TTL, ETS, distributed cache, cache warmer, cache warmup,
-
-  cache invalidation, cache hits, cache misses, Cachex.fetch, Cachex.put, Cachex.get.
+description: >-
+  Use when adding or changing caching with Cachex in Elixir, including TTL policies, cache-aside or Cachex.fetch patterns, cache warmers, invalidation, stats, and distributed caches.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

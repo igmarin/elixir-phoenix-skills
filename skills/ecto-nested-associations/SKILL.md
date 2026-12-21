@@ -3,14 +3,8 @@ name: ecto-nested-associations
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for ALL nested association and multi-table work. Invoke before writing cast_assoc,
-  cast_embed, Ecto.Multi, or cascade operations. Covers nested creates, updates with on_replace,
-  Ecto.Multi for unrelated tables, on_delete strategies, and FK indexes.
-  Trigger words: cast_assoc, cast_embed, Ecto.Multi, nested, association, cascade, on_delete,
-
-  on_replace, has_many, has_one, belongs_to, many_to_many, preload, nested_changeset,
-  multi-table transaction, atomic create, atomic update.
+description: >-
+  Use when writing nested or multi-table Ecto writes with cast_assoc, cast_embed, Ecto.Multi, on_replace, on_delete cascades, or FK indexes for has_many, has_one, belongs_to, or many_to_many.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -260,7 +254,7 @@ end
 | Predecessor | This Skill | Successor |
 |-------------|------------|-----------|
 | ecto-changeset-patterns | ecto-nested-associations | testing-essentials |
-| ecto-essentials | ecto-nested-associations | apply-ecto-conventions |
+| ecto-essentials | ecto-nested-associations | ecto-migration |
 
 **Companion skills:**
 - `ecto-essentials` — schema, migration, and association basics

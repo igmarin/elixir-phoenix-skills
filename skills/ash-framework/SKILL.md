@@ -3,15 +3,8 @@ name: ash-framework
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY when considering, adopting, or working with Ash Framework for Elixir applications.
-  Invoke before starting a new Ash project or major refactor. Guides defining Ash resources with
-  attributes and relationships, configuring actions and policies, using Ash extensions (AshPostgres,
-  AshPhoenix, AshJsonApi), and migrating from Phoenix contexts to Ash DSL patterns.
-  Trigger words: Ash Framework, Ash resource, Ash action, resource-oriented, DSL, alternative to contexts,
-
-  Ash domain, Ash policy, Ash extension, ash_postgres, ash_phoenix, Ash.JsonApi, AshQuery,
-  AshChangeset, use Ash.Resource, use Ash.Domain.
+description: >-
+  Use when adopting, building, or refactoring with Ash Framework, including Ash resources, actions, policies, domains, AshPostgres, AshPhoenix, AshJsonApi, or moving Phoenix contexts to Ash.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

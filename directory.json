@@ -1,9 +1,9 @@
 {
   "name": "igmarin/elixir-phoenix-skills",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "license": "MIT",
   "depends_on": [],
-  "summary": "Curated library of 38 atomic skills, 8 playbooks, and 1 orchestrator for Elixir and Phoenix development. Covers core Elixir patterns, Phoenix LiveView, Ecto, OTP, Oban, testing, security, deployment, real-time, and modern tooling (Req, Swoosh, Cachex, Broadway, Ash). Physical layout is flat: skills/<name>/SKILL.md.",
+  "summary": "Curated library of 34 skills for Elixir and Phoenix development. Covers core Elixir patterns, Phoenix LiveView, Ecto, OTP, Oban, testing, security, deployment, real-time, and modern tooling (Req, Swoosh, Cachex, Broadway, Ash). Physical layout is flat: skills/<name>/SKILL.md.",
   "skills": {
     "elixir-essentials": {
       "path": "skills/elixir-essentials/SKILL.md"
@@ -74,8 +74,8 @@
     "apply-phoenix-controller-conventions": {
       "path": "skills/apply-phoenix-controller-conventions/SKILL.md"
     },
-    "code-review": {
-      "path": "skills/code-review/SKILL.md"
+    "elixir-review": {
+      "path": "skills/elixir-review/SKILL.md"
     },
     "refactor-code": {
       "path": "skills/refactor-code/SKILL.md"

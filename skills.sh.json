@@ -59,7 +59,7 @@
         "property-based-testing",
         "security-essentials",
         "code-quality",
-        "code-review",
+        "elixir-review",
         "refactor-code",
         "respond-to-review"
       ]

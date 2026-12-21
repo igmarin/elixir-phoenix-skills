@@ -3,16 +3,8 @@ name: mix-tasks-generators
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY when creating custom Mix tasks or using Phoenix generators. Invoke before defining
-  custom Mix task modules with argument parsing and subcommands, scaffolding resources with
-  phx.gen.live or phx.gen.context, generating authentication systems with phx.gen.auth,
-  configuring dependencies and aliases in mix.exs, or writing tests for custom tasks.
-  Covers Mix.Tasks module creation, generator patterns, and Mix project configuration.
-  Trigger words: Mix task, custom task, phx.gen, generators, mix.exs, project configuration,
-  phx.gen.live, phx.gen.auth, scaffold, seed data, ecto.setup, mix help, Mix.Project,
-  OptionParser, @shortdoc, preferred_cli_env, alias, mix run, generator, phx.gen.html,
-  phx.gen.context, phx.gen.json, phx.gen.channel.
+description: >-
+  Use when writing a custom Mix task, running Phoenix generators (phx.gen.live, phx.gen.context, phx.gen.auth, phx.gen.json), or changing mix.exs aliases, dependencies, or project config.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

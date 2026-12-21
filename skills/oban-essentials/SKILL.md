@@ -3,11 +3,8 @@ name: oban-essentials
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for ALL Oban work. Invoke before writing workers or enqueuing jobs.
-  Covers worker definition, enqueuing, return values, queue configuration, idempotency,
-  unique jobs, scheduled/recurring jobs, pruning, testing with Oban.Testing, and arg best practices.
-  Trigger words: Oban, worker, job, queue, enqueue, perform, cron, idempotent, background job.
+description: >-
+  Use when writing Oban workers or enqueuing background jobs, including return values, queue config, idempotency, unique, scheduled or cron jobs, pruning, and Oban.Testing.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -325,6 +322,5 @@ SendReport.new(%{user_id: user.id, report_id: report.id})
 | elixir-essentials | oban-essentials | telemetry-essentials |
 
 **Companion skills:**
-- `background-job` — playbook that orchestrates the full worker workflow
 - `broadway-data-pipelines` — high-throughput pipelines fed by external message queues
 - `telemetry-essentials` — observe job execution and failures

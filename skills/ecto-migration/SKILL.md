@@ -3,11 +3,8 @@ name: ecto-migration
 type: playbook
 tags: [playbooks]
 license: MIT
-description: >
-  Safe migration playbook with hard gates and HITL for production risk: plan locks/rollback →
-  implement schema-only migration → migrate/rollback/re-migrate → never mix backfill →
-  expand-contract for NOT NULL → suite green.
-  Trigger: migration, ecto.migrate, add column, index concurrently, expand-contract.
+description: >-
+  Use when writing an Ecto migration (add column, index, constraint, NOT NULL, index concurrently) that needs a rollback plan, schema-only changes, a migrate-rollback-migrate check, and expand-contract steps.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -18,12 +15,11 @@ metadata:
     - source: self
       skills:
         - ecto-essentials
-        - apply-ecto-conventions
 ---
 
 # Ecto Migration Playbook
 
-## HARD-GATE
+## Rules
 
 - A migration plan and rollback story are documented before any migration is written.
 - Schema changes and data backfill are never combined in the same migration.
@@ -40,8 +36,7 @@ Any schema change: tables, columns, indexes, constraints.
 
 | Skill | Path | Role |
 |-------|------|------|
-| `ecto-essentials` | `skills/ecto-essentials/` | Migrations/schemas |
-| `apply-ecto-conventions` | `skills/apply-ecto-conventions/` | Repo/query conventions |
+| `ecto-essentials` | `skills/ecto-essentials/` | Migrations, schemas, Repo/query conventions |
 
 ## Flow
 
@@ -62,7 +57,7 @@ Assess: lock risk, expand-contract need, rollback strategy, index concurrency.
 
 **Production authorization:** prepare and test the migration and rollback locally within the authorized task. Before executing production-impacting locks or a production expand-contract rollout, confirm authorization for that concrete operation; preserve authorization already given.
 
-**HARD GATE — Plan and rollback documented:**
+**Check — plan and rollback documented:**
 
 - [ ] Lock risk and index concurrency are assessed.
 - [ ] Rollback strategy is documented.
@@ -75,7 +70,7 @@ Assess: lock risk, expand-contract need, rollback strategy, index concurrency.
 - Schema change **or** data backfill — **never both** in one migration
 - Indexes on FKs; reversible `change/0` when possible
 
-**HARD GATE — No combined schema and data migrations:**
+**Check — no combined schema and data migrations:**
 
 - [ ] The migration changes schema **or** performs a data backfill, not both.
 - [ ] Indexes are added on foreign keys.
@@ -91,7 +86,7 @@ mix ecto.rollback
 mix ecto.migrate
 ```
 
-**HARD GATE — Migrate-rollback-migrate cycle green:**
+**Check — migrate-rollback-migrate cycle green:**
 
 - [ ] `mix ecto.migrate` → `mix ecto.rollback` → `mix ecto.migrate` succeeds.
 
@@ -105,7 +100,7 @@ mix test
 
 Update schemas/typespecs if columns changed.
 
-**HARD GATE — Format Credo and full suite green:**
+**Check — format, Credo, and full suite green:**
 
 - [ ] A test that depends on the new schema/constraint failed before the migration and passes after.
 - [ ] `mix test`, `mix format --check-formatted`, and `mix credo --strict` pass.
@@ -125,21 +120,6 @@ Update schemas/typespecs if columns changed.
 
 Irreversible migration → stop; write compensating migration; do not force production.
 
-## Output Style
+## Report
 
-```markdown
-## Ecto Migration Report
-
-**Plan:** <lock risk, rollback strategy, HITL status>
-**Migration:** `<migration filename>`
-**HARD-GATE results:**
-- Plan and rollback documented: PASS / FAIL
-- No combined schema and data migrations: PASS / FAIL
-- Migrate-rollback-migrate cycle green: PASS / FAIL
-- Format Credo and full suite green: PASS / FAIL
-**Command results:**
-- `mix ecto.migrate`: exit 0 / non-zero
-- `mix ecto.rollback`: exit 0 / non-zero
-- `mix test`: exit 0 / non-zero
-**Verdict:** APPROVE / REQUEST_CHANGES
-```
+Report the migration file, the rollback plan, the commands you ran with their exit codes, and whether production approval is still needed.

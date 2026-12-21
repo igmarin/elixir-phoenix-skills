@@ -1,7 +1,7 @@
 ---
 name: ecto-essentials
 type: atomic
-description: Use for Ecto schemas, queries, changesets, associations, preloads, transactions, and persistence boundaries in an existing Elixir project.
+description: Use when working with Ecto schemas, queries, changesets, associations, preloads, transactions, and persistence boundaries in an existing Elixir project.
 metadata:
   user-invocable: "true"
 ---
