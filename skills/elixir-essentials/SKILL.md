@@ -1,7 +1,7 @@
 ---
 name: elixir-essentials
 type: atomic
-description: Use for Elixir language and OTP work without a narrower domain skill. This is the shared baseline for the elixir-phoenix profile.
+description: Use when doing Elixir language or OTP work that has no narrower domain skill; this is the shared baseline for the elixir-phoenix profile.
 metadata:
   user-invocable: "true"
 ---

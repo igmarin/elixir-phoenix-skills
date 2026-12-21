@@ -23,4 +23,4 @@ Follow the generated authentication code and Phoenix version in the project. Kee
 3. Derive LiveView identity from the verified session. Never trust a client-supplied user ID or socket param as identity.
 4. Test unauthenticated redirect, valid session, invalid session, registration validation, and the changed flow.
 
-Keep authorization rules in policies or `phoenix-authorization-patterns`. Authentication changes require focused tests; schema or session changes need an explicit migration/compatibility checkpoint when they affect existing users.
+Keep authorization rules in policies or `phoenix-authorization-patterns`. Authentication changes require focused tests; schema or session changes that affect existing users need a migration and compatibility plan, and approval before they touch production data.

@@ -3,11 +3,8 @@ name: phoenix-pubsub-patterns
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for ALL PubSub and real-time broadcast work. Invoke before writing PubSub.subscribe,
-  broadcast, or handle_info for real-time updates. Covers subscription patterns, broadcasting from
-  contexts, topic naming, scoped broadcasting, immutable assign updates, and testing.
-  Trigger words: PubSub, subscribe, broadcast, handle_info, real-time, topic, presence.
+description: >-
+  Use when adding Phoenix PubSub subscribe, broadcast, or handle_info for real-time updates, including topic naming, scoped broadcasts from contexts, assign updates, and tests.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

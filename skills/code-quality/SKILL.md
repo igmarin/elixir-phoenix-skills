@@ -1,7 +1,7 @@
 ---
 name: code-quality
 type: atomic
-description: Use for a targeted Elixir quality pass, Credo configuration, static analysis, or simplifying code without changing behavior.
+description: Use when doing a targeted Elixir quality pass, configuring Credo, running static analysis, or simplifying code without changing behavior.
 metadata:
   user-invocable: "true"
 ---
@@ -16,4 +16,4 @@ Inspect the changed path and the project's existing config first. Keep the small
 - Run Sobelow or dependency audits for security-sensitive changes, not as a ritual for every edit.
 - Refactor only with tests that protect the affected behavior. Do not invent numeric complexity thresholds.
 
-Report the checks run and any failures. For a broader diff review, use `code-review`.
+Report the checks run and any failures. For a broader diff review, use `elixir-review`.

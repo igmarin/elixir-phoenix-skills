@@ -3,11 +3,8 @@ name: phoenix-uploads
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for file upload features. Invoke before implementing upload or file serving functionality.
-  Covers manual uploads, upload configuration, file validation, safe filenames, static paths,
-  and template patterns.
-  Trigger words: upload, file upload, allow_upload, consume_uploaded_entries, static_paths, file serving.
+description: >-
+  Use when implementing file uploads or file serving in Phoenix, including allow_upload, consume_uploaded_entries, file validation, safe filenames, and static_paths.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -155,7 +152,7 @@ end
 | Predecessor | This Skill | Successor |
 |-------------|------------|-----------|
 | phoenix-liveview-essentials | phoenix-uploads | testing-essentials |
-| apply-phoenix-liveview-conventions | phoenix-uploads | security-essentials |
+| phoenix-liveview-essentials | phoenix-uploads | security-essentials |
 
 **Companion skills:**
 - `phoenix-liveview-essentials` — LiveView lifecycle and form binding

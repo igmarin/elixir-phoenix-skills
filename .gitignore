@@ -19,3 +19,4 @@ rs-guard-metrics.json
 graphify-out/
 repomix-output.xml
 repomix-output.md
+__pycache__/

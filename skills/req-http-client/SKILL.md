@@ -3,11 +3,8 @@ name: req-http-client
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Use when making HTTP requests from Elixir applications. Invoke before integrating external APIs.
-  Covers Req setup, request patterns, error handling, retries, timeouts, and testing with Req.Test.
-  Req is the modern HTTP client for Elixir, replacing HTTPoison and Tesla.
-  Trigger words: Req, HTTP client, HTTP request, API integration, external API, HTTPoison replacement.
+description: >-
+  Use when making HTTP requests or integrating an external API from Elixir with Req, including retries, timeouts, error handling, Req.Test, or replacing HTTPoison or Tesla.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

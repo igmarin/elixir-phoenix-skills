@@ -3,15 +3,8 @@ name: apply-phoenix-controller-conventions
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Use when writing new controller code in Phoenix applications. Enforces consistent
-  patterns for RESTful routing, plug pipeline ordering, action methods, strong
-  parameters, content negotiation, fallback controllers, and error handling.
-  Covers resource routing, controller plugs, conn.assigns, json/html rendering,
-  and authentication plugs.
-  Trigger words: phoenix controller conventions, controller patterns, phoenix
-  router, plug pipeline, controller plugs, fallback controller, strong params,
-  phoenix routes, action fallback.
+description: >-
+  Use when writing or changing Phoenix controllers, router scopes, plug pipelines, strong params, fallback controllers, content negotiation, or controller authentication plugs.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -289,5 +282,5 @@ Avoid `get_user!/1` (raises) for user-triggered lookups; reserve bang variants f
 **Companion skills:**
 - `phoenix-json-api` — RESTful API controller patterns and versioning
 - `phoenix-liveview-essentials` — LiveView for interactive pages
-- `phoenix-scopes` — authentication and authorization setup
+- `phoenix-authentication` — authentication setup; `phoenix-authorization-patterns` for permissions
 - `phoenix-uploads` — file upload in controller actions

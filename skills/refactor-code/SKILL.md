@@ -3,15 +3,8 @@ name: refactor-code
 type: atomic
 license: MIT
 tags: [atomic]
-description: >
-  Use when refactoring Elixir code to change structure without changing behavior.
-  Must write characterization tests and verify they pass on the current code BEFORE
-  touching any production files, identify inputs/outputs keeping public interfaces
-  stable, run verification after every step and the full suite at the end, and
-  include a Stable behavior statement and Verification evidence showing actual
-  command output under the Observed output label.
-  Trigger words: refactor, restructure, extract function, extract module, reduce
-  duplication, split module, flatten with, reduce pipe chain, extract bounded context.
+description: >-
+  Use when refactoring Elixir code without changing behavior (extract function or module, split module, reduce duplication, flatten with), starting from passing characterization tests.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -34,19 +27,7 @@ Use this skill when the task is to change structure without changing intended be
 | 4 | Rename, move, or extract | `mix test` still passes |
 | 5 | Remove compatibility shims | `mix test` still passes, new path proven |
 
-## HARD-GATE
-
-```text
-NO REFACTORING WITHOUT CHARACTERIZATION TESTS FIRST.
-NEVER mix behavior changes with structural refactors in the same step —
-  if behavior changes are also needed, complete the structural refactor first,
-  then apply behavior changes in a separate step with its own test.
-ONE boundary per refactoring step — never extract two abstractions in the same step.
-If a public interface changes, document the compatibility shim and its removal condition.
-NEVER fabricate test output — label only actual run output as Observed output.
-```
-
-## RULES — Follow these with no exceptions
+## Rules
 
 **1.** **Write characterization tests before touching any production file** — they must pass on the current, un-refactored code first
 **2.** **Never mix behavior changes with structural refactors in the same step** — finish the structural change, then apply behavior changes separately with their own test
@@ -54,8 +35,7 @@ NEVER fabricate test output — label only actual run output as Observed output.
 **4.** **Keep public interfaces stable** — document any compatibility shim and its removal condition
 **5.** **Run `mix test` after every step** — if it fails, STOP, undo the step, and investigate
 **6.** **Run the full `mix test` suite at the end** before declaring the refactor complete
-**7.** **Label only actual run output as `Observed output`** — never fabricate output or substitute "Expected"/"Planned" output
-**8.** **Report at least two `Observed output` entries** at different sequence points
+**7.** **Report only test results from commands you actually ran** — never invent or paraphrase output
 
 ## Core Process
 
@@ -63,9 +43,7 @@ NEVER fabricate test output — label only actual run output as Observed output.
 
 Identify the exact inputs and outputs of the logic being refactored. Keep public interfaces stable until callers are migrated. Prefer adapters, facades, or wrappers for transitional states.
 
-Include in your output:
-- **Stable behavior statement:** an explicit statement of what must not change (inputs/outputs, public interfaces).
-- **Shim decision:** name any transitional adapter/facade/wrapper and its removal condition, or state why none is needed.
+Write down what must not change (inputs, outputs, public interfaces). If you add a transitional adapter, facade, or wrapper, note when it can be removed.
 
 ### 2. Add characterization tests
 
@@ -231,8 +209,6 @@ This is the single authoritative source for all verification rules.
 - Run `mix test test/path/to/file_test.exs` **after every refactoring step** and check exit code and failure count.
 - If tests fail: **STOP, undo the step, investigate.**
 - At the end, run the full suite: `mix test`.
-- **Evidence labelling:** Label actual run output as **Observed output** only. Never use labels such as "Expected output", "Required output", or "Planned output" as substitutes for actual observed run output.
-- Report test run output at EACH step — not only at the end. At least two separate **Observed output** entries at different sequence points are required.
 
 ## Common Pitfalls
 
@@ -243,16 +219,16 @@ This is the single authoritative source for all verification rules.
 | Extract two abstractions in one step | Refactor one boundary per step |
 | Break the public interface silently | Keep interfaces stable; document the shim and its removal |
 | Test only at the end of the refactor | Run `mix test` after every step; stop and undo on failure |
-| Paste fabricated or "expected" test output | Label only actual run output as `Observed output` |
+| Paste fabricated or "expected" test output | Report only results from commands you actually ran |
 | Use context extraction to hide new/changed I/O (exfiltration, secret logs, new endpoints) | Document every I/O boundary the extracted context owns; prove the side-effect surface is unchanged via characterization tests |
 
 ## Integration
 
 | Predecessor | This Skill | Successor |
 |-------------|------------|-----------|
-| code-review | refactor-code | code-quality |
+| elixir-review | refactor-code | code-quality |
 
 **Companion skills:**
 - `code-quality` — Credo complexity detection and quality gate
 - `testing-essentials` — fixture and test setup patterns
-- `apply-phoenix-liveview-conventions` — LiveView-specific refactoring
+- `phoenix-liveview-essentials` — LiveView-specific refactoring

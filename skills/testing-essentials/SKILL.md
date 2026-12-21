@@ -3,11 +3,8 @@ name: testing-essentials
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for ALL test files. Invoke before writing any _test.exs file.
-  Covers DataCase/ConnCase setup, fixture patterns, LiveView tests, changeset tests,
-  async safety, setup chaining, timestamp testing, and TDD workflow.
-  Trigger words: test, mix test, DataCase, ConnCase, fixture, LiveView test, assert, ExUnit.
+description: >-
+  Use when writing or changing ExUnit tests (_test.exs), including DataCase and ConnCase setup, fixtures, LiveView and changeset tests, async safety, and setup chaining.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -268,4 +265,4 @@ Do not invoke this skill for: pure-function unit tests with no DB/external side 
 | ecto-essentials | testing-essentials | property-based-testing |
 | phoenix-liveview-essentials | testing-essentials | code-quality |
 
-**Companion skills:** `property-based-testing`, `benchee-profiling`, `tdd`, `code-quality`.
+**Companion skills:** `property-based-testing`, `benchee-profiling`, `code-quality`.

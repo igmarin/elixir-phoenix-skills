@@ -4,10 +4,7 @@ type: atomic
 tags: [atomic]
 license: MIT
 description: >-
-  Handles all Phoenix Channels work. Use when building socket authentication, topic authorization,
-  handle_in patterns, Presence tracking, or channel testing. Covers non-LiveView real-time features
-  for mobile clients, SPAs, and external APIs. Trigger words: Channels, socket, channel, Presence,
-  handle_in, topic, real-time, WebSocket.
+  Use when building Phoenix Channels or WebSocket features for non-LiveView clients, including socket authentication, topic authorization, handle_in, Presence, and channel tests.
 metadata:
   version: "1.0.0"
   user-invocable: "true"

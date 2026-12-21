@@ -3,10 +3,8 @@ name: swoosh-emails
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Use when sending emails from Phoenix applications. Invoke before implementing email functionality.
-  Covers Swoosh setup, email templates, delivery configuration, testing, and production adapters.
-  Trigger words: email, Swoosh, mailer, email templates, SMTP, SendGrid, email testing.
+description: >-
+  Use when sending email from Phoenix with Swoosh, including mailer setup, templates, delivery adapters such as SMTP or SendGrid, and email tests.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -265,7 +263,7 @@ config :swoosh, serve: true
 
 | Predecessor | This Skill | Successor |
 |-------------|------------|-----------|
-| phoenix-auth-customization | swoosh-emails | oban-essentials |
+| phoenix-authentication | swoosh-emails | oban-essentials |
 | ecto-essentials | swoosh-emails | testing-essentials |
 
 **Companion skills:**

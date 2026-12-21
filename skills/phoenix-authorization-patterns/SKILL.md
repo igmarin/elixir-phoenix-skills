@@ -3,12 +3,8 @@ name: phoenix-authorization-patterns
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Handles all authorization and access control work in Phoenix and LiveView applications. Covers
-  server-side authorization, owner-only patterns, scoped queries, policy modules, controller
-  authorization, and authorization testing. Use when writing permission checks, policy modules,
-  or role-based access controls, or when addressing authorization, access control, permission,
-  policy, role, owner, scoped query, or IDOR concerns.
+description: >-
+  Use when writing permission checks, policy modules, role-based access, owner-only rules, scoped queries, or IDOR fixes in Phoenix controllers or LiveViews, and their authorization tests.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -156,8 +152,7 @@ end
 
 | Skill | Purpose |
 |---|---|
-| **phoenix-liveview-auth** | Authentication (who you are) |
-| **phoenix-scopes** | Phoenix 1.8+ Scope-based auth |
+| **phoenix-authentication** | Authentication (who you are), including Phoenix 1.8+ Scope-based auth |
 | **testing-essentials** | Testing patterns |
 | **security-essentials** | Broader security best practices |
 

@@ -8,12 +8,12 @@ A project-scoped set of Elixir, OTP, Ecto, Phoenix, security, operations, and qu
 
 | Old entry | Use |
 |---|---|
-| `elixir-skill-router` | shared `work-router` |
+| `elixir-skill-router`, shared `work-router` | shared `heads-down` |
 | Ecto convention pair | `ecto-essentials` |
 | LiveView convention pair or `liveview` | `phoenix-liveview-essentials` |
-| `code-review-playbook` | `code-review` |
+| `code-review-playbook`, `code-review` | `elixir-review` |
 | `credo-config`, `quality` | `code-quality` |
-| `tdd`, `bug-fix`, `setup`, `background-job` | shared router plus the matching domain skill |
+| `tdd`, `bug-fix`, `setup`, `background-job` | shared `heads-down` plus the matching domain skill |
 | `phoenix-scopes`, `phoenix-auth-customization`, `phoenix-liveview-auth` | `phoenix-authentication`; authorization remains separate |
 
 Run `python3 scripts/validate-catalog.py` and the script unit tests after changes.

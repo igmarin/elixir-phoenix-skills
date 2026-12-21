@@ -3,11 +3,8 @@ name: typespec-dialyzer
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  Use when adding type safety to Elixir code, writing public functions, or refactoring.
-  Specs document FCIS boundaries: pure core inputs/outputs and edge effects via tagged tuples.
-  Covers @spec, @type, Dialyxir setup, ignore files, CI PLT cache. Trigger words: typespec,
-  @spec, @type, Dialyzer, Dialyxir, type safety, type checking.
+description: >-
+  Use when adding @spec or @type to Elixir code or setting up Dialyzer with Dialyxir, ignore files, and CI PLT caching, with specs that document pure core inputs and tagged-tuple edge effects.
 metadata:
   version: "1.0.0"
   user-invocable: "true"
@@ -239,4 +236,4 @@ mix dialyzer --format short
 | elixir-essentials | typespec-dialyzer | code-quality |
 | ecto-essentials | typespec-dialyzer | testing-essentials |
 
-**Companion:** `code-quality`, `credo-config`.
+**Companion:** `code-quality`.

@@ -3,14 +3,8 @@ name: liveview-streams
 type: atomic
 tags: [atomic]
 license: MIT
-description: >
-  MANDATORY for handling large collections in LiveView. Invoke before rendering lists with 100+ items.
-  Covers Phoenix.LiveView.stream/4, stream_insert, stream_delete, DOM patching efficiency,
-  and pagination with streams. Available in LiveView 0.19+.
-  Trigger words: stream, LiveView stream, large list, pagination, DOM patching, stream_insert,
-
-  stream_delete, phx-update="stream", stream_configure, stream_many, infinite scroll,
-  virtualized list, DOM ID, dom_id.
+description: >-
+  Use when rendering large or paginated collections in LiveView with streams, stream_insert, stream_delete, phx-update="stream", or infinite scroll (LiveView 0.19+).
 metadata:
   version: "1.0.0"
   user-invocable: "true"
