@@ -18,9 +18,9 @@ The following 19 skills were adapted from the original elixir-phoenix-guide:
 - otp-essentials
 - oban-essentials
 - code-quality
-- phoenix-liveview-auth (now part of phoenix-authentication)
+- phoenix-liveview-auth
 - ecto-changeset-patterns
-- phoenix-auth-customization (now part of phoenix-authentication)
+- phoenix-auth-customization
 - phoenix-pubsub-patterns
 - phoenix-authorization-patterns
 - ecto-nested-associations
